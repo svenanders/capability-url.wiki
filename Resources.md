@@ -1,4 +1,4 @@
-
+* [Good Practices for Capability URLs](https://www.w3.org/TR/capability-urls/)
 * [lua-resty-hmac](https://github.com/jamesmarlowe/lua-resty-hmac/blob/master/README.md#new)
 * [HMAC-SHA256 example](https://gist.github.com/agrueneberg/6585680)
 * [What is a Capability URL](https://www.slideshare.net/dappelquist/capability-ur-ls-for-london-web-standards)
